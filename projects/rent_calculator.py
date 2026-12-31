@@ -23,6 +23,13 @@ misc = int(input("Miscellaneous Expenses: "))
 
 
 sum = rent + food + (electricity_units * per_unit_cost) + water + wifi + misc
+budget = 20000;
 
 
 print("Total monthly expense: " + str(sum))
+
+if sum <= budget:
+  print("Expenses are within budget.")
+else:
+  print("Expense are out of budget.")
+
